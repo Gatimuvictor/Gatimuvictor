@@ -3,7 +3,23 @@
 <style>
   .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  
+  @keyframes altF { 0%, 42% { fill: #e5484d; } 50%, 92% { fill: #f28c4a; } 100% { fill: #e5484d; } }
+  @keyframes altFr { 0%, 42% { fill: #f28c4a; } 50%, 92% { fill: #e5484d; } 100% { fill: #f28c4a; } }
+  @keyframes altS { 0%, 42% { stroke: #e5484d; } 50%, 92% { stroke: #f28c4a; } 100% { stroke: #e5484d; } }
+  @keyframes altSr { 0%, 42% { stroke: #f28c4a; } 50%, 92% { stroke: #e5484d; } 100% { stroke: #f28c4a; } }
+  @keyframes altStop { 0%, 42% { stop-color: #e5484d; } 50%, 92% { stop-color: #f28c4a; } 100% { stop-color: #e5484d; } }
+  @keyframes altStopR { 0%, 42% { stop-color: #f28c4a; } 50%, 92% { stop-color: #e5484d; } 100% { stop-color: #f28c4a; } }
+  @keyframes altFS { 0%, 42% { fill: #e5484d; stroke: #e5484d; } 50%, 92% { fill: #f28c4a; stroke: #f28c4a; } 100% { fill: #e5484d; stroke: #e5484d; } }
+  @keyframes altFSr { 0%, 42% { fill: #f28c4a; stroke: #f28c4a; } 50%, 92% { fill: #e5484d; stroke: #e5484d; } 100% { fill: #f28c4a; stroke: #f28c4a; } }
+  .af  { animation: altF 4s ease-in-out infinite; }
+  .afr { animation: altFr 4s ease-in-out infinite; }
+  .as  { animation: altS 4s ease-in-out infinite; }
+  .asr { animation: altSr 4s ease-in-out infinite; }
+  .sa  { animation: altStop 4s ease-in-out infinite; }
+  .sar { animation: altStopR 4s ease-in-out infinite; }
+  .afs  { animation: altFS 4s ease-in-out infinite; }
+  .afsr { animation: altFSr 4s ease-in-out infinite; }
   
   .fade { animation: fadeUp .7s cubic-bezier(.2,.7,.2,1) both; }
   .line { animation: fadeIn .5s ease both; }
@@ -15,20 +31,21 @@
   @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(60px,30px); } }
   @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(-70px,-20px); } }
   @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1222"/>
-      <stop offset="1" stop-color="#0d1117"/>
+      <stop offset="0" stop-color="#1d1414"/>
+      <stop offset="1" stop-color="#141212"/>
     </linearGradient>
     <linearGradient id="role" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58a6ff"/>
-      <stop offset="1" stop-color="#a371f7"/>
+      <stop class="sa" offset="0" stop-color="#e5484d"/>
+      <stop class="sar" offset="1" stop-color="#f28c4a"/>
     </linearGradient>
-    <radialGradient id="glowA"><stop offset="0" stop-color="#58a6ff" stop-opacity="0.35"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowB"><stop offset="0" stop-color="#a371f7" stop-opacity="0.3"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowA"><stop class="sa" offset="0" stop-color="#e5484d" stop-opacity="0.32"/><stop offset="1" stop-color="#e5484d" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop class="sar" offset="0" stop-color="#f28c4a" stop-opacity="0.28"/><stop offset="1" stop-color="#f28c4a" stop-opacity="0"/></radialGradient>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#4b5563" fill-opacity="0.35"/>
+      <circle cx="2" cy="2" r="1.1" fill="#5c5350" fill-opacity="0.35"/>
     </pattern>
     <linearGradient id="dotFade" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#fff" stop-opacity="0"/>
@@ -48,51 +65,51 @@
     <circle class="orbA" cx="880" cy="70" r="300" fill="url(#glowA)"/>
     <circle class="orbB" cx="1120" cy="340" r="260" fill="url(#glowB)"/>
   </g>
-  <rect x=".5" y=".5" width="1199" height="359" rx="21.5" fill="none" stroke="#1f2a3a"/>
+  <rect x=".5" y=".5" width="1199" height="359" rx="21.5" fill="none" stroke="#2f2727"/>
 
   <g class="fade" style="animation-delay:.05s">
-    <text x="64" y="92" class="mono" font-size="16" fill="#8b949e"><tspan fill="#3fb950">~/gatimuvictor</tspan> $ whoami<tspan class="cursor" fill="#58a6ff">&#160;_</tspan></text>
+    <text x="64" y="92" class="mono" font-size="16" fill="#a8a09b"><tspan fill="#3ecf6e">~/gatimuvictor</tspan> $ whoami<tspan class="cursor" fill="#f28c4a">&#160;_</tspan></text>
   </g>
   <g class="fade" style="animation-delay:.18s">
-    <text x="62" y="162" class="sans" font-size="58" font-weight="700" letter-spacing="-1.2" fill="#e6edf3">John Victor Gatimu</text>
+    <text x="62" y="162" class="sans" font-size="58" font-weight="700" letter-spacing="-1.2" fill="#f5efeb">John Victor Gatimu</text>
   </g>
   <g class="fade" style="animation-delay:.32s">
     <text x="64" y="214" class="sans" font-size="28" font-weight="600" fill="url(#role)">Full Stack Systems Developer</text>
   </g>
   <g>
     <g class="fade" style="animation-delay:0.55s">
-      <rect x="64" y="262" width="95" height="36" rx="18" fill="#58a6ff" fill-opacity="0.1" stroke="#58a6ff" stroke-opacity="0.45"/>
-      <text x="111.5" y="285.5" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#58a6ff">Laravel</text>
+      <rect class="afs" x="64" y="262" width="95" height="36" rx="18" fill="#e5484d" fill-opacity="0.1" stroke="#e5484d" stroke-opacity="0.5"/>
+      <text class="sans af" x="111.5" y="285.5" text-anchor="middle" font-size="15" font-weight="600" fill="#e5484d">Laravel</text>
     </g>
     <g class="fade" style="animation-delay:0.63s">
-      <rect x="169" y="262" width="86" height="36" rx="18" fill="#58a6ff" fill-opacity="0.1" stroke="#58a6ff" stroke-opacity="0.45"/>
-      <text x="212" y="285.5" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#58a6ff">Django</text>
+      <rect class="afsr" x="169" y="262" width="86" height="36" rx="18" fill="#e5484d" fill-opacity="0.1" stroke="#e5484d" stroke-opacity="0.5"/>
+      <text class="sans afr" x="212" y="285.5" text-anchor="middle" font-size="15" font-weight="600" fill="#e5484d">Django</text>
     </g>
     <g class="fade" style="animation-delay:0.7100000000000001s">
-      <rect x="265" y="262" width="234" height="36" rx="18" fill="#58a6ff" fill-opacity="0.1" stroke="#58a6ff" stroke-opacity="0.45"/>
-      <text x="382" y="285.5" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#58a6ff">Database Administration</text>
+      <rect class="afs" x="265" y="262" width="234" height="36" rx="18" fill="#e5484d" fill-opacity="0.1" stroke="#e5484d" stroke-opacity="0.5"/>
+      <text class="sans af" x="382" y="285.5" text-anchor="middle" font-size="15" font-weight="600" fill="#e5484d">Database Administration</text>
     </g>
     <g class="fade" style="animation-delay:0.79s">
-      <rect x="509" y="262" width="217" height="36" rx="18" fill="#58a6ff" fill-opacity="0.1" stroke="#58a6ff" stroke-opacity="0.45"/>
-      <text x="617.5" y="285.5" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#58a6ff">D365 Business Central</text>
+      <rect class="afsr" x="509" y="262" width="217" height="36" rx="18" fill="#e5484d" fill-opacity="0.1" stroke="#e5484d" stroke-opacity="0.5"/>
+      <text class="sans afr" x="617.5" y="285.5" text-anchor="middle" font-size="15" font-weight="600" fill="#e5484d">D365 Business Central</text>
     </g>
   </g>
 
   <g class="fade" style="animation-delay:.45s" filter="url(#shadow)">
-    <rect x="742" y="74" width="404" height="232" rx="14" fill="#0b111b" stroke="#1f2a3a"/>
-    <path d="M742 88a14 14 0 0 1 14 -14h376a14 14 0 0 1 14 14v26h-404z" fill="#0f1726"/>
-    <line x1="742" y1="114" x2="1146" y2="114" stroke="#1f2a3a"/>
+    <rect x="742" y="74" width="404" height="232" rx="14" fill="#141111" stroke="#2f2727"/>
+    <path d="M742 88a14 14 0 0 1 14 -14h376a14 14 0 0 1 14 14v26h-404z" fill="#1e1818"/>
+    <line x1="742" y1="114" x2="1146" y2="114" stroke="#2f2727"/>
     <circle cx="764" cy="94" r="5.5" fill="#ff5f57"/>
     <circle cx="782" cy="94" r="5.5" fill="#febc2e"/>
     <circle cx="800" cy="94" r="5.5" fill="#28c840"/>
-    <text x="944" y="99" text-anchor="middle" class="mono" font-size="12.5" fill="#8b949e">profile.php</text>
+    <text x="944" y="99" text-anchor="middle" class="mono" font-size="12.5" fill="#a8a09b">profile.php</text>
   </g>
   <g>
-    <text x="766" y="152" class="mono line" font-size="14" style="animation-delay:0.8s"><tspan fill="#d2a8ff">$victor</tspan><tspan fill="#8b949e">&#160;=&#160;[</tspan></text>
-    <text x="766" y="177" class="mono line" font-size="14" style="animation-delay:0.92s"><tspan fill="#ff7b72">&#160;&#160;&#160;&#160;&#39;backend&#39;</tspan><tspan fill="#8b949e">&#160;=&gt;&#160;[</tspan><tspan fill="#a5d6ff">&#39;Laravel&#39;</tspan><tspan fill="#8b949e">,&#160;</tspan><tspan fill="#a5d6ff">&#39;Django&#39;</tspan><tspan fill="#8b949e">],</tspan></text>
-    <text x="766" y="202" class="mono line" font-size="14" style="animation-delay:1.04s"><tspan fill="#ff7b72">&#160;&#160;&#160;&#160;&#39;data&#39;&#160;&#160;&#160;</tspan><tspan fill="#8b949e">&#160;=&gt;&#160;[</tspan><tspan fill="#a5d6ff">&#39;MySQL&#39;</tspan><tspan fill="#8b949e">,&#160;</tspan><tspan fill="#a5d6ff">&#39;PostgreSQL&#39;</tspan><tspan fill="#8b949e">],</tspan></text>
-    <text x="766" y="227" class="mono line" font-size="14" style="animation-delay:1.1600000000000001s"><tspan fill="#ff7b72">&#160;&#160;&#160;&#160;&#39;erp&#39;&#160;&#160;&#160;&#160;</tspan><tspan fill="#8b949e">&#160;=&gt;&#160;</tspan><tspan fill="#a5d6ff">&#39;Business&#160;Central&#39;</tspan><tspan fill="#8b949e">,</tspan></text>
-    <text x="766" y="252" class="mono line" font-size="14" style="animation-delay:1.28s"><tspan fill="#ff7b72">&#160;&#160;&#160;&#160;&#39;focus&#39;&#160;&#160;</tspan><tspan fill="#8b949e">&#160;=&gt;&#160;</tspan><tspan fill="#a5d6ff">&#39;reliable&#160;systems&#39;</tspan><tspan fill="#8b949e">,</tspan></text>
-    <text x="766" y="277" class="mono line" font-size="14" style="animation-delay:1.4s"><tspan fill="#8b949e">];</tspan></text>
+    <text x="766" y="152" class="mono line" font-size="14" style="animation-delay:0.8s"><tspan fill="#f28c4a">$victor</tspan><tspan fill="#a8a09b">&#160;=&#160;[</tspan></text>
+    <text x="766" y="177" class="mono line" font-size="14" style="animation-delay:0.92s"><tspan fill="#e5484d">&#160;&#160;&#160;&#160;&#39;backend&#39;</tspan><tspan fill="#a8a09b">&#160;=&gt;&#160;[</tspan><tspan fill="#f7c6a3">&#39;Laravel&#39;</tspan><tspan fill="#a8a09b">,&#160;</tspan><tspan fill="#f7c6a3">&#39;Django&#39;</tspan><tspan fill="#a8a09b">],</tspan></text>
+    <text x="766" y="202" class="mono line" font-size="14" style="animation-delay:1.04s"><tspan fill="#e5484d">&#160;&#160;&#160;&#160;&#39;data&#39;&#160;&#160;&#160;</tspan><tspan fill="#a8a09b">&#160;=&gt;&#160;[</tspan><tspan fill="#f7c6a3">&#39;MySQL&#39;</tspan><tspan fill="#a8a09b">,&#160;</tspan><tspan fill="#f7c6a3">&#39;PostgreSQL&#39;</tspan><tspan fill="#a8a09b">],</tspan></text>
+    <text x="766" y="227" class="mono line" font-size="14" style="animation-delay:1.1600000000000001s"><tspan fill="#e5484d">&#160;&#160;&#160;&#160;&#39;erp&#39;&#160;&#160;&#160;&#160;</tspan><tspan fill="#a8a09b">&#160;=&gt;&#160;</tspan><tspan fill="#f7c6a3">&#39;Business&#160;Central&#39;</tspan><tspan fill="#a8a09b">,</tspan></text>
+    <text x="766" y="252" class="mono line" font-size="14" style="animation-delay:1.28s"><tspan fill="#e5484d">&#160;&#160;&#160;&#160;&#39;focus&#39;&#160;&#160;</tspan><tspan fill="#a8a09b">&#160;=&gt;&#160;</tspan><tspan fill="#f7c6a3">&#39;reliable&#160;systems&#39;</tspan><tspan fill="#a8a09b">,</tspan></text>
+    <text x="766" y="277" class="mono line" font-size="14" style="animation-delay:1.4s"><tspan fill="#a8a09b">];</tspan></text>
   </g>
 </svg>
