@@ -31,13 +31,12 @@ export function statsCard(d, t) {
   const isDark = t.name === 'dark';
 
   const tiles = [
-    { label: 'Contributions', value: fmtNum(d.totalYear), sub: 'last 12 months', accent: t.blue },
+    { label: 'Contributions', value: fmtNum(d.totalYear), sub: 'last 12 months' },
     {
       label: 'Current streak',
       value: d.currentStreak.length,
       unit: d.currentStreak.length === 1 ? 'day' : 'days',
       sub: d.currentStreak.length ? fmtRange(d.currentStreak) : 'starts with the next commit',
-      accent: t.amber,
       highlight: true,
     },
     {
@@ -45,30 +44,31 @@ export function statsCard(d, t) {
       value: d.longestStreak.length,
       unit: d.longestStreak.length === 1 ? 'day' : 'days',
       sub: fmtRange(d.longestStreak) || 'no streak yet',
-      accent: t.violet,
     },
-    { label: 'Active days', value: fmtNum(d.activeDays), sub: 'last 12 months', accent: t.green },
+    { label: 'Active days', value: fmtNum(d.activeDays), sub: 'last 12 months' },
     {
       label: 'Repositories',
       value: fmtNum(d.repoCount),
       sub: d.privateRepoCount ? `${fmtNum(d.privateRepoCount)} private` : 'owned',
-      accent: t.coral,
     },
   ];
 
   const body = tiles
     .map((tile, i) => {
       const x = i * (tileW + gap);
+      // Neighbouring tiles alternate crimson and orange, in opposite phase
+      tile.accent = i % 2 ? t.violet : t.blue;
+      const cf = i % 2 ? 'afr' : 'af';
       const valueText = String(tile.value);
       const unitX = 26 + valueText.length * 30.5 + 10;
       return `<g class="fade" style="animation-delay:${0.05 + i * 0.07}s">
-    <rect x="${x + 0.5}" y="0.5" width="${tileW - 1}" height="${H - 1}" rx="18" fill="${t.card}" stroke="${tile.highlight ? tile.accent : t.cardEdge}" stroke-opacity="${tile.highlight ? 0.6 : 1}"/>
+    <rect ${tile.highlight ? `class="${i % 2 ? 'asr' : 'as'}"` : ''} x="${x + 0.5}" y="0.5" width="${tileW - 1}" height="${H - 1}" rx="18" fill="${t.card}" stroke="${tile.highlight ? tile.accent : t.cardEdge}" stroke-opacity="${tile.highlight ? 0.6 : 1}"/>
     <rect x="${x + 0.5}" y="0.5" width="${tileW - 1}" height="${H - 1}" rx="18" fill="url(#wash${i})"/>
-    <circle cx="${x + 30}" cy="40" r="5" fill="${tile.accent}"/>
+    <circle class="${cf}" cx="${x + 30}" cy="40" r="5" fill="${tile.accent}"/>
     <text x="${x + 44}" y="46" class="sans" font-size="17" font-weight="600" fill="${t.muted}">${esc(tile.label)}</text>
     <text x="${x + 24}" y="128" class="sans" font-size="50" font-weight="700" letter-spacing="-1" fill="${t.text}">${esc(valueText)}</text>
     ${tile.unit ? `<text x="${x + unitX}" y="128" class="sans" font-size="20" font-weight="600" fill="${t.muted}">${tile.unit}</text>` : ''}
-    <text x="${x + 26}" y="178" class="sans" font-size="15.5" fill="${tile.accent}">${esc(tile.sub)}</text>
+    <text x="${x + 26}" y="178" class="sans ${cf}" font-size="15.5" fill="${tile.accent}">${esc(tile.sub)}</text>
   </g>`;
     })
     .join('\n  ');
@@ -76,13 +76,13 @@ export function statsCard(d, t) {
   const washes = tiles
     .map(
       (tile, i) => `<radialGradient id="wash${i}" cx="1" cy="0" r="1">
-      <stop offset="0" stop-color="${tile.accent}" stop-opacity="${(tile.highlight ? 0.22 : 0.12) * (isDark ? 1 : 0.6)}"/>
+      <stop class="${i % 2 ? 'sar' : 'sa'}" offset="0" stop-color="${tile.accent}" stop-opacity="${(tile.highlight ? 0.22 : 0.12) * (isDark ? 1 : 0.6)}"/>
       <stop offset="1" stop-color="${tile.accent}" stop-opacity="0"/>
     </radialGradient>`,
     )
     .join('\n    ');
 
-  return `${svgOpen(W, H, `GitHub stats for ${d.login}`, FADE)}
+  return `${svgOpen(W, H, `GitHub stats for ${d.login}`, FADE, t)}
   <defs>
     ${washes}
   </defs>
@@ -190,10 +190,10 @@ export function activityCard(d, t) {
         const bw = 22 + label.length * 9;
         const bx = Math.min(Math.max(px - bw / 2, L), R - bw);
         return `<g class="pop">
-      <line x1="${px}" y1="${py}" x2="${px}" y2="${BOTTOM}" stroke="${t.blue}" stroke-opacity=".35" stroke-dasharray="2 4"/>
-      <circle cx="${px}" cy="${py}" r="11" fill="${t.blue}" fill-opacity=".18"/>
-      <circle cx="${px}" cy="${py}" r="5.5" fill="${t.bg}" stroke="${t.blue}" stroke-width="3"/>
-      <rect x="${bx}" y="${py - 46}" width="${bw}" height="28" rx="8" fill="${t.blue}"/>
+      <line class="as" x1="${px}" y1="${py}" x2="${px}" y2="${BOTTOM}" stroke="${t.blue}" stroke-opacity=".35" stroke-dasharray="2 4"/>
+      <circle class="af" cx="${px}" cy="${py}" r="11" fill="${t.blue}" fill-opacity=".18"/>
+      <circle class="as" cx="${px}" cy="${py}" r="5.5" fill="${t.card}" stroke="${t.blue}" stroke-width="3"/>
+      <rect class="af" x="${bx}" y="${py - 46}" width="${bw}" height="28" rx="8" fill="${t.blue}"/>
       <text x="${bx + bw / 2}" y="${py - 27}" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="${t.bg}">${label}</text>
     </g>`;
       })()
@@ -205,15 +205,15 @@ export function activityCard(d, t) {
   .pop { animation: fadeIn .6s ease 2.1s both; }
   @keyframes draw { to { stroke-dashoffset: 0; } }
   @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-  @media (prefers-reduced-motion: reduce) { .draw { stroke-dashoffset: 0; } }`)}
+  @media (prefers-reduced-motion: reduce) { .draw { stroke-dashoffset: 0; } }`, t)}
   <defs>
     <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="${t.blue}" stop-opacity="${t.name === 'dark' ? 0.45 : 0.28}"/>
+      <stop class="sa" offset="0" stop-color="${t.blue}" stop-opacity="${t.name === 'dark' ? 0.42 : 0.24}"/>
       <stop offset="1" stop-color="${t.blue}" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="${t.violet}"/>
-      <stop offset="1" stop-color="${t.blue}"/>
+      <stop class="sar" offset="0" stop-color="${t.violet}"/>
+      <stop class="sa" offset="1" stop-color="${t.blue}"/>
     </linearGradient>
     <filter id="glow" x="-5%" y="-30%" width="110%" height="160%">
       <feGaussianBlur stdDeviation="5" result="b"/>
@@ -224,7 +224,7 @@ export function activityCard(d, t) {
   <g class="fade">
     <text x="32" y="54" class="sans" font-size="24" font-weight="700" fill="${t.text}">Contribution activity</text>
     <text x="32" y="84" class="sans" font-size="16" fill="${t.muted}">${esc(subtitle)}</text>
-    <text x="${W - 32}" y="54" text-anchor="end" class="sans" font-size="24" font-weight="700" fill="${t.blue}">${fmtNum(d.totalYear)}</text>
+    <text x="${W - 32}" y="54" text-anchor="end" class="sans af" font-size="24" font-weight="700" fill="${t.blue}">${fmtNum(d.totalYear)}</text>
     <text x="${W - 32}" y="84" text-anchor="end" class="sans" font-size="16" fill="${t.muted}">contributions in the last year</text>
   </g>
   <g>
@@ -255,10 +255,10 @@ export function languagesCard(d, t) {
   }</text>`;
 
   if (!total) {
-    return `${svgOpen(W, H, `Most used languages for ${d.login}`, FADE)}
+    return `${svgOpen(W, H, `Most used languages for ${d.login}`, FADE, t)}
   <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="${t.card}" stroke="${t.cardEdge}"/>
   <g class="fade">${header}
-  <text x="32" y="140" class="sans" font-size="17" fill="${t.blue}">Add the PROFILE_STATS_TOKEN secret so private repositories are included.</text></g>
+  <text x="32" y="140" class="sans af" font-size="17" fill="${t.blue}">Add the PROFILE_STATS_TOKEN secret so private repositories are included.</text></g>
 </svg>
 `;
   }
@@ -291,7 +291,7 @@ export function languagesCard(d, t) {
 
   return `${svgOpen(W, H, `Most used languages for ${d.login}`, `${FADE}
   .grow { animation: grow 1.4s cubic-bezier(.2,.7,.2,1) .1s both; transform-origin: 32px 0; }
-  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }`)}
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }`, t)}
   <defs>
     <clipPath id="bar"><rect x="${barX}" y="112" width="${barW}" height="16" rx="8"/></clipPath>
   </defs>
