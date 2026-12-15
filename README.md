@@ -1,4 +1,5 @@
 <!--
+  Colours follow victordevsystems.com (crimson and coral orange).
   Profile README for github.com/Gatimuvictor
   Graphics in assets/ and generated/ are vector SVGs built by
   .github/workflows/profile-cards.yml (refreshed every 6 hours).
@@ -11,10 +12,10 @@
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Laravel+%26+Django+systems+built+for+production;Database+administration%3A+MySQL+%C2%B7+PostgreSQL+%C2%B7+SQL+Server;Dynamics+365+Business+Central+extensions+in+AL;ERP%2C+POS+and+integration+platforms" alt="What I build" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=E5484D&center=true&vCenter=true&width=760&lines=Laravel+%26+Django+systems+built+for+production;Database+administration%3A+MySQL+%C2%B7+PostgreSQL+%C2%B7+SQL+Server;Dynamics+365+Business+Central+extensions+in+AL;ERP%2C+POS+and+integration+platforms" alt="What I build" />
   <br>
-  <img src="https://komarev.com/ghpvc/?username=Gatimuvictor&label=Profile%20views&color=58a6ff&style=flat-square" alt="Profile views" />
-  <a href="https://victordevsystems.com"><img src="https://img.shields.io/badge/VictordevTech_LTD-victordevsystems.com-1f6feb?style=flat-square&labelColor=30363d" alt="VictordevTech LTD" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Gatimuvictor&label=Profile%20views&color=e5484d&style=flat-square" alt="Profile views" />
+  <a href="https://victordevsystems.com"><img src="https://img.shields.io/badge/VictorDev.ltd-victordevsystems.com-b42318?style=flat-square&labelColor=1a1717" alt="VictordevTech LTD" /></a>
 </p>
 
 ## About me
@@ -133,7 +134,7 @@
 ## Connect
 
 <p>
-  <a href="https://victordevsystems.com"><img src="https://img.shields.io/badge/Website-victordevsystems.com-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://victordevsystems.com"><img src="https://img.shields.io/badge/Website-victordevsystems.com-B42318?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:gatimujohn98@gmail.com"><img src="https://img.shields.io/badge/Email-gatimujohn98@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
