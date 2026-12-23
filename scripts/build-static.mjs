@@ -18,6 +18,34 @@ const PROFILE = {
     [['key', "    'focus'  "], ['punct', ' => '], ['str', "'reliable systems'"], ['punct', ',']],
     [['punct', '];']],
   ],
+  // Tech stack card. `core` items render as filled chips, the rest as outlined chips.
+  stack: [
+    {
+      group: 'Backend',
+      items: ['PHP', 'Laravel', 'Python', 'Django', 'REST APIs', 'Node.js', 'Firebase'],
+      core: ['Laravel', 'Django'],
+    },
+    {
+      group: 'Databases',
+      items: ['MySQL', 'MariaDB', 'PostgreSQL', 'SQL Server', 'MongoDB', 'SQLite', 'Redis'],
+      core: ['MySQL', 'PostgreSQL'],
+    },
+    {
+      group: 'ERP & Microsoft',
+      items: ['Dynamics 365 Business Central', 'AL Language', 'OData APIs', 'Power BI', 'Azure'],
+      core: ['Dynamics 365 Business Central'],
+    },
+    {
+      group: 'Frontend',
+      items: ['HTML5', 'CSS3', 'JavaScript', 'Vue.js', 'jQuery', 'Bootstrap', 'Tailwind CSS', 'Chart.js'],
+      core: ['Vue.js'],
+    },
+    {
+      group: 'DevOps & tools',
+      items: ['Git', 'Docker', 'Linux', 'Nginx', 'Apache', 'Postman', 'Figma'],
+      core: ['Docker'],
+    },
+  ],
   expertise: [
     {
       no: '01',
@@ -207,9 +235,106 @@ function expertise(t) {
 `;
 }
 
+function stack(t) {
+  const W = 1200;
+  const isDark = t.name === 'dark';
+  const labelX = 32;
+  const chipX0 = 236;
+  const chipRight = W - 32;
+  const chipH = 36;
+  const chipGap = 10;
+  const rowGap = 10;
+  const groupGap = 26;
+  const minGroupH = 54;
+
+  let y = 124;
+  let chipIndex = 0;
+  const total = PROFILE.stack.reduce((s, g) => s + g.items.length, 0);
+
+  const groups = PROFILE.stack
+    .map((g, gi) => {
+      const alt = gi % 2 === 1; // neighbouring groups run in opposite phase
+      const a = alt ? t.violet : t.blue;
+      const cf = alt ? 'afr' : 'af';
+      const cfs = alt ? 'afsr' : 'afs';
+      const groupTop = y;
+      let x = chipX0;
+      let rowY = y;
+
+      const chips = g.items
+        .map((label) => {
+          const core = g.core.includes(label);
+          const w = Math.round(textWidth(label, 15, { bold: true }) + 34);
+          if (x + w > chipRight) {
+            x = chipX0;
+            rowY += chipH + rowGap;
+          }
+          const delay = (0.1 + chipIndex++ * 0.03).toFixed(2);
+          const out = core
+            ? `<g class="fade" style="animation-delay:${delay}s">
+      <rect class="${cf}" x="${x}" y="${rowY}" width="${w}" height="${chipH}" rx="18" fill="${a}"/>
+      <text class="sans" x="${x + w / 2}" y="${rowY + 23.5}" text-anchor="middle" font-size="15" font-weight="700" fill="${isDark ? t.bgDeep : '#ffffff'}">${esc(label)}</text>
+    </g>`
+            : `<g class="fade" style="animation-delay:${delay}s">
+      <rect class="${cfs}" x="${x}" y="${rowY}" width="${w}" height="${chipH}" rx="18" fill="${a}" fill-opacity="${isDark ? 0.1 : 0.07}" stroke="${a}" stroke-opacity="${isDark ? 0.5 : 0.4}"/>
+      <text class="sans ${cf}" x="${x + w / 2}" y="${rowY + 23.5}" text-anchor="middle" font-size="15" font-weight="600" fill="${a}">${esc(label)}</text>
+    </g>`;
+          x += w + chipGap;
+          return out;
+        })
+        .join('\n    ');
+
+      const groupBottom = Math.max(rowY + chipH, groupTop + minGroupH);
+      const label = `<g class="fade" style="animation-delay:${(0.05 + gi * 0.08).toFixed(2)}s">
+      <circle class="${cf}" cx="${labelX + 6}" cy="${groupTop + 18}" r="5" fill="${a}"/>
+      <text class="sans" x="${labelX + 22}" y="${groupTop + 24}" font-size="18" font-weight="700" fill="${t.text}">${esc(g.group)}</text>
+      <text class="mono ${cf}" x="${labelX + 22}" y="${groupTop + 46}" font-size="13" fill="${a}">${g.items.length} tools</text>
+    </g>`;
+      const sep =
+        gi < PROFILE.stack.length - 1
+          ? `<line x1="${labelX}" y1="${groupBottom + groupGap / 2}" x2="${chipRight}" y2="${groupBottom + groupGap / 2}" stroke="${t.cardEdge}" stroke-dasharray="3 5"/>`
+          : '';
+      y = groupBottom + groupGap;
+      return `${label}\n    ${chips}\n    ${sep}`;
+    })
+    .join('\n  ');
+
+  const H = y - groupGap + 30;
+
+  // Legend in the header: one filled and one outlined sample chip
+  const legendY = 40;
+  const legend = `<g class="fade" style="animation-delay:.05s">
+    <rect class="af" x="${W - 32 - 196}" y="${legendY}" width="60" height="26" rx="13" fill="${t.blue}"/>
+    <text class="sans" x="${W - 32 - 166}" y="${legendY + 17.5}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${isDark ? t.bgDeep : '#ffffff'}">Core</text>
+    <rect class="afsr" x="${W - 32 - 126}" y="${legendY}" width="126" height="26" rx="13" fill="${t.violet}" fill-opacity="${isDark ? 0.1 : 0.07}" stroke="${t.violet}" stroke-opacity="${isDark ? 0.5 : 0.4}"/>
+    <text class="sans afr" x="${W - 32 - 63}" y="${legendY + 17.5}" text-anchor="middle" font-size="12.5" font-weight="600" fill="${t.violet}">Used regularly</text>
+  </g>`;
+
+  return `${svgOpen(W, H, `Tech stack: ${PROFILE.stack.map((g) => g.items.join(', ')).join('; ')}`, `
+  .fade { animation: fadeUp .7s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }`, t)}
+  <defs>
+    <radialGradient id="wash" cx="1" cy="0" r="0.9">
+      <stop class="sa" offset="0" stop-color="${t.blue}" stop-opacity="${isDark ? 0.14 : 0.07}"/>
+      <stop offset="1" stop-color="${t.blue}" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="${t.card}" stroke="${t.cardEdge}"/>
+  <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#wash)"/>
+  <g class="fade">
+    <text x="32" y="54" class="sans" font-size="24" font-weight="700" fill="${t.text}">Tech stack</text>
+    <text x="32" y="84" class="sans" font-size="16" fill="${t.muted}">${total} technologies across ${PROFILE.stack.length} areas, from database to front end</text>
+  </g>
+  ${legend}
+  ${groups}
+</svg>
+`;
+}
+
 mkdirSync('assets', { recursive: true });
 for (const t of Object.values(THEMES)) {
   writeFileSync(`assets/header-${t.name}.svg`, header(t));
   writeFileSync(`assets/expertise-${t.name}.svg`, expertise(t));
+  writeFileSync(`assets/stack-${t.name}.svg`, stack(t));
 }
-console.log('Built assets/header-*.svg and assets/expertise-*.svg');
+console.log('Built assets/header-*.svg, assets/expertise-*.svg and assets/stack-*.svg');

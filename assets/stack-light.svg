@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="528" viewBox="0 0 1200 528" role="img" aria-label="Tech stack: PHP, Laravel, Python, Django, REST APIs, Node.js, Firebase; MySQL, MariaDB, PostgreSQL, SQL Server, MongoDB, SQLite, Redis; Dynamics 365 Business Central, AL Language, OData APIs, Power BI, Azure; HTML5, CSS3, JavaScript, Vue.js, jQuery, Bootstrap, Tailwind CSS, Chart.js; Git, Docker, Linux, Nginx, Apache, Postman, Figma">
+<title>Tech stack: PHP, Laravel, Python, Django, REST APIs, Node.js, Firebase; MySQL, MariaDB, PostgreSQL, SQL Server, MongoDB, SQLite, Redis; Dynamics 365 Business Central, AL Language, OData APIs, Power BI, Azure; HTML5, CSS3, JavaScript, Vue.js, jQuery, Bootstrap, Tailwind CSS, Chart.js; Git, Docker, Linux, Nginx, Apache, Postman, Figma</title>
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; }
+  
+  @keyframes altF { 0%, 42% { fill: #b42318; } 50%, 92% { fill: #d9622b; } 100% { fill: #b42318; } }
+  @keyframes altFr { 0%, 42% { fill: #d9622b; } 50%, 92% { fill: #b42318; } 100% { fill: #d9622b; } }
+  @keyframes altS { 0%, 42% { stroke: #b42318; } 50%, 92% { stroke: #d9622b; } 100% { stroke: #b42318; } }
+  @keyframes altSr { 0%, 42% { stroke: #d9622b; } 50%, 92% { stroke: #b42318; } 100% { stroke: #d9622b; } }
+  @keyframes altStop { 0%, 42% { stop-color: #b42318; } 50%, 92% { stop-color: #d9622b; } 100% { stop-color: #b42318; } }
+  @keyframes altStopR { 0%, 42% { stop-color: #d9622b; } 50%, 92% { stop-color: #b42318; } 100% { stop-color: #d9622b; } }
+  @keyframes altFS { 0%, 42% { fill: #b42318; stroke: #b42318; } 50%, 92% { fill: #d9622b; stroke: #d9622b; } 100% { fill: #b42318; stroke: #b42318; } }
+  @keyframes altFSr { 0%, 42% { fill: #d9622b; stroke: #d9622b; } 50%, 92% { fill: #b42318; stroke: #b42318; } 100% { fill: #d9622b; stroke: #d9622b; } }
+  .af  { animation: altF 4s ease-in-out infinite; }
+  .afr { animation: altFr 4s ease-in-out infinite; }
+  .as  { animation: altS 4s ease-in-out infinite; }
+  .asr { animation: altSr 4s ease-in-out infinite; }
+  .sa  { animation: altStop 4s ease-in-out infinite; }
+  .sar { animation: altStopR 4s ease-in-out infinite; }
+  .afs  { animation: altFS 4s ease-in-out infinite; }
+  .afsr { animation: altFSr 4s ease-in-out infinite; }
+  
+  .fade { animation: fadeUp .7s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  <defs>
+    <radialGradient id="wash" cx="1" cy="0" r="0.9">
+      <stop class="sa" offset="0" stop-color="#b42318" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#b42318" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".5" y=".5" width="1199" height="527" rx="18" fill="#fcfbfa" stroke="#e4dcd6"/>
+  <rect x=".5" y=".5" width="1199" height="527" rx="18" fill="url(#wash)"/>
+  <g class="fade">
+    <text x="32" y="54" class="sans" font-size="24" font-weight="700" fill="#1c1917">Tech stack</text>
+    <text x="32" y="84" class="sans" font-size="16" fill="#5f5752">34 technologies across 5 areas, from database to front end</text>
+  </g>
+  <g class="fade" style="animation-delay:.05s">
+    <rect class="af" x="972" y="40" width="60" height="26" rx="13" fill="#b42318"/>
+    <text class="sans" x="1002" y="57.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">Core</text>
+    <rect class="afsr" x="1042" y="40" width="126" height="26" rx="13" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+    <text class="sans afr" x="1105" y="57.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#d9622b">Used regularly</text>
+  </g>
+  <g class="fade" style="animation-delay:0.05s">
+      <circle class="af" cx="38" cy="142" r="5" fill="#b42318"/>
+      <text class="sans" x="54" y="148" font-size="18" font-weight="700" fill="#1c1917">Backend</text>
+      <text class="mono af" x="54" y="170" font-size="13" fill="#b42318">7 tools</text>
+    </g>
+    <g class="fade" style="animation-delay:0.10s">
+      <rect class="afs" x="236" y="124" width="60" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="266" y="147.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">PHP</text>
+    </g>
+    <g class="fade" style="animation-delay:0.13s">
+      <rect class="af" x="306" y="124" width="95" height="36" rx="18" fill="#b42318"/>
+      <text class="sans" x="353.5" y="147.5" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Laravel</text>
+    </g>
+    <g class="fade" style="animation-delay:0.16s">
+      <rect class="afs" x="411" y="124" width="86" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="454" y="147.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Python</text>
+    </g>
+    <g class="fade" style="animation-delay:0.19s">
+      <rect class="af" x="507" y="124" width="86" height="36" rx="18" fill="#b42318"/>
+      <text class="sans" x="550" y="147.5" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Django</text>
+    </g>
+    <g class="fade" style="animation-delay:0.22s">
+      <rect class="afs" x="603" y="124" width="112" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="659" y="147.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">REST APIs</text>
+    </g>
+    <g class="fade" style="animation-delay:0.25s">
+      <rect class="afs" x="725" y="124" width="95" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="772.5" y="147.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Node.js</text>
+    </g>
+    <g class="fade" style="animation-delay:0.28s">
+      <rect class="afs" x="830" y="124" width="104" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="882" y="147.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Firebase</text>
+    </g>
+    <line x1="32" y1="191" x2="1168" y2="191" stroke="#e4dcd6" stroke-dasharray="3 5"/>
+  <g class="fade" style="animation-delay:0.13s">
+      <circle class="afr" cx="38" cy="222" r="5" fill="#d9622b"/>
+      <text class="sans" x="54" y="228" font-size="18" font-weight="700" fill="#1c1917">Databases</text>
+      <text class="mono afr" x="54" y="250" font-size="13" fill="#d9622b">7 tools</text>
+    </g>
+    <g class="fade" style="animation-delay:0.31s">
+      <rect class="afr" x="236" y="204" width="78" height="36" rx="18" fill="#d9622b"/>
+      <text class="sans" x="275" y="227.5" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">MySQL</text>
+    </g>
+    <g class="fade" style="animation-delay:0.34s">
+      <rect class="afsr" x="324" y="204" width="95" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="371.5" y="227.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">MariaDB</text>
+    </g>
+    <g class="fade" style="animation-delay:0.37s">
+      <rect class="afr" x="429" y="204" width="121" height="36" rx="18" fill="#d9622b"/>
+      <text class="sans" x="489.5" y="227.5" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">PostgreSQL</text>
+    </g>
+    <g class="fade" style="animation-delay:0.40s">
+      <rect class="afsr" x="560" y="204" width="121" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="620.5" y="227.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">SQL Server</text>
+    </g>
+    <g class="fade" style="animation-delay:0.43s">
+      <rect class="afsr" x="691" y="204" width="95" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="738.5" y="227.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">MongoDB</text>
+    </g>
+    <g class="fade" style="animation-delay:0.46s">
+      <rect class="afsr" x="796" y="204" width="86" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="839" y="227.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">SQLite</text>
+    </g>
+    <g class="fade" style="animation-delay:0.49s">
+      <rect class="afsr" x="892" y="204" width="78" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="931" y="227.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">Redis</text>
+    </g>
+    <line x1="32" y1="271" x2="1168" y2="271" stroke="#e4dcd6" stroke-dasharray="3 5"/>
+  <g class="fade" style="animation-delay:0.21s">
+      <circle class="af" cx="38" cy="302" r="5" fill="#b42318"/>
+      <text class="sans" x="54" y="308" font-size="18" font-weight="700" fill="#1c1917">ERP &amp; Microsoft</text>
+      <text class="mono af" x="54" y="330" font-size="13" fill="#b42318">5 tools</text>
+    </g>
+    <g class="fade" style="animation-delay:0.52s">
+      <rect class="af" x="236" y="284" width="286" height="36" rx="18" fill="#b42318"/>
+      <text class="sans" x="379" y="307.5" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Dynamics 365 Business Central</text>
+    </g>
+    <g class="fade" style="animation-delay:0.55s">
+      <rect class="afs" x="532" y="284" width="130" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="597" y="307.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">AL Language</text>
+    </g>
+    <g class="fade" style="animation-delay:0.58s">
+      <rect class="afs" x="672" y="284" width="121" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="732.5" y="307.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">OData APIs</text>
+    </g>
+    <g class="fade" style="animation-delay:0.61s">
+      <rect class="afs" x="803" y="284" width="104" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="855" y="307.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Power BI</text>
+    </g>
+    <g class="fade" style="animation-delay:0.64s">
+      <rect class="afs" x="917" y="284" width="78" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="956" y="307.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Azure</text>
+    </g>
+    <line x1="32" y1="351" x2="1168" y2="351" stroke="#e4dcd6" stroke-dasharray="3 5"/>
+  <g class="fade" style="animation-delay:0.29s">
+      <circle class="afr" cx="38" cy="382" r="5" fill="#d9622b"/>
+      <text class="sans" x="54" y="388" font-size="18" font-weight="700" fill="#1c1917">Frontend</text>
+      <text class="mono afr" x="54" y="410" font-size="13" fill="#d9622b">8 tools</text>
+    </g>
+    <g class="fade" style="animation-delay:0.67s">
+      <rect class="afsr" x="236" y="364" width="78" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="275" y="387.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">HTML5</text>
+    </g>
+    <g class="fade" style="animation-delay:0.70s">
+      <rect class="afsr" x="324" y="364" width="69" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="358.5" y="387.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">CSS3</text>
+    </g>
+    <g class="fade" style="animation-delay:0.73s">
+      <rect class="afsr" x="403" y="364" width="121" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="463.5" y="387.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">JavaScript</text>
+    </g>
+    <g class="fade" style="animation-delay:0.76s">
+      <rect class="afr" x="534" y="364" width="86" height="36" rx="18" fill="#d9622b"/>
+      <text class="sans" x="577" y="387.5" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Vue.js</text>
+    </g>
+    <g class="fade" style="animation-delay:0.79s">
+      <rect class="afsr" x="630" y="364" width="86" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="673" y="387.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">jQuery</text>
+    </g>
+    <g class="fade" style="animation-delay:0.82s">
+      <rect class="afsr" x="726" y="364" width="112" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="782" y="387.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">Bootstrap</text>
+    </g>
+    <g class="fade" style="animation-delay:0.85s">
+      <rect class="afsr" x="848" y="364" width="138" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="917" y="387.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">Tailwind CSS</text>
+    </g>
+    <g class="fade" style="animation-delay:0.88s">
+      <rect class="afsr" x="996" y="364" width="104" height="36" rx="18" fill="#d9622b" fill-opacity="0.07" stroke="#d9622b" stroke-opacity="0.4"/>
+      <text class="sans afr" x="1048" y="387.5" text-anchor="middle" font-size="15" font-weight="600" fill="#d9622b">Chart.js</text>
+    </g>
+    <line x1="32" y1="431" x2="1168" y2="431" stroke="#e4dcd6" stroke-dasharray="3 5"/>
+  <g class="fade" style="animation-delay:0.37s">
+      <circle class="af" cx="38" cy="462" r="5" fill="#b42318"/>
+      <text class="sans" x="54" y="468" font-size="18" font-weight="700" fill="#1c1917">DevOps &amp; tools</text>
+      <text class="mono af" x="54" y="490" font-size="13" fill="#b42318">7 tools</text>
+    </g>
+    <g class="fade" style="animation-delay:0.91s">
+      <rect class="afs" x="236" y="444" width="60" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="266" y="467.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Git</text>
+    </g>
+    <g class="fade" style="animation-delay:0.94s">
+      <rect class="af" x="306" y="444" width="86" height="36" rx="18" fill="#b42318"/>
+      <text class="sans" x="349" y="467.5" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Docker</text>
+    </g>
+    <g class="fade" style="animation-delay:0.97s">
+      <rect class="afs" x="402" y="444" width="78" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="441" y="467.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Linux</text>
+    </g>
+    <g class="fade" style="animation-delay:1.00s">
+      <rect class="afs" x="490" y="444" width="78" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="529" y="467.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Nginx</text>
+    </g>
+    <g class="fade" style="animation-delay:1.03s">
+      <rect class="afs" x="578" y="444" width="86" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="621" y="467.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Apache</text>
+    </g>
+    <g class="fade" style="animation-delay:1.06s">
+      <rect class="afs" x="674" y="444" width="95" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="721.5" y="467.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Postman</text>
+    </g>
+    <g class="fade" style="animation-delay:1.09s">
+      <rect class="afs" x="779" y="444" width="78" height="36" rx="18" fill="#b42318" fill-opacity="0.07" stroke="#b42318" stroke-opacity="0.4"/>
+      <text class="sans af" x="818" y="467.5" text-anchor="middle" font-size="15" font-weight="600" fill="#b42318">Figma</text>
+    </g>
+    
+</svg>
