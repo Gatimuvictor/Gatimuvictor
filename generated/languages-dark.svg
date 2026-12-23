@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Most used languages for Gatimuvictor">
+<title>Most used languages for Gatimuvictor</title>
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; }
+  
+  @keyframes altF { 0%, 42% { fill: #e5484d; } 50%, 92% { fill: #f28c4a; } 100% { fill: #e5484d; } }
+  @keyframes altFr { 0%, 42% { fill: #f28c4a; } 50%, 92% { fill: #e5484d; } 100% { fill: #f28c4a; } }
+  @keyframes altS { 0%, 42% { stroke: #e5484d; } 50%, 92% { stroke: #f28c4a; } 100% { stroke: #e5484d; } }
+  @keyframes altSr { 0%, 42% { stroke: #f28c4a; } 50%, 92% { stroke: #e5484d; } 100% { stroke: #f28c4a; } }
+  @keyframes altStop { 0%, 42% { stop-color: #e5484d; } 50%, 92% { stop-color: #f28c4a; } 100% { stop-color: #e5484d; } }
+  @keyframes altStopR { 0%, 42% { stop-color: #f28c4a; } 50%, 92% { stop-color: #e5484d; } 100% { stop-color: #f28c4a; } }
+  @keyframes altFS { 0%, 42% { fill: #e5484d; stroke: #e5484d; } 50%, 92% { fill: #f28c4a; stroke: #f28c4a; } 100% { fill: #e5484d; stroke: #e5484d; } }
+  @keyframes altFSr { 0%, 42% { fill: #f28c4a; stroke: #f28c4a; } 50%, 92% { fill: #e5484d; stroke: #e5484d; } 100% { fill: #f28c4a; stroke: #f28c4a; } }
+  .af  { animation: altF 4s ease-in-out infinite; }
+  .afr { animation: altFr 4s ease-in-out infinite; }
+  .as  { animation: altS 4s ease-in-out infinite; }
+  .asr { animation: altSr 4s ease-in-out infinite; }
+  .sa  { animation: altStop 4s ease-in-out infinite; }
+  .sar { animation: altStopR 4s ease-in-out infinite; }
+  .afs  { animation: altFS 4s ease-in-out infinite; }
+  .afsr { animation: altFSr 4s ease-in-out infinite; }
+  
+  .fade { animation: fadeUp .7s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  <rect x=".5" y=".5" width="1199" height="189" rx="18" fill="#1a1717" stroke="#2f2727"/>
+  <g class="fade"><text x="32" y="54" class="sans" font-size="24" font-weight="700" fill="#f5efeb">Most used languages</text>
+  <text x="32" y="84" class="sans" font-size="16" fill="#a8a09b">No language data yet</text>
+  <text x="32" y="140" class="sans af" font-size="17" fill="#e5484d">Most of my work lives in private client repositories.</text></g>
+</svg>
