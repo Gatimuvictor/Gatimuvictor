@@ -1,0 +1,14 @@
+{
+  "name": "gatimuvictor-profile",
+  "private": true,
+  "description": "Build scripts for the github.com/Gatimuvictor profile README graphics",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build:static": "node scripts/build-static.mjs",
+    "build:cards": "node scripts/generate-cards.mjs",
+    "build": "npm run build:static && npm run build:cards"
+  }
+}

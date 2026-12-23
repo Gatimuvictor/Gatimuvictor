@@ -136,5 +136,7 @@
 <p>
   <a href="https://victordevsystems.com"><img src="https://img.shields.io/badge/Website-victordevsystems.com-B42318?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:gatimujohn98@gmail.com"><img src="https://img.shields.io/badge/Email-gatimujohn98@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <!-- Add your LinkedIn profile URL below, then remove this comment wrapper.
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  -->
 </p>

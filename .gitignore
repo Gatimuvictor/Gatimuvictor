@@ -1,0 +1,12 @@
+# Dependencies (the build has none, but keep installs out of the repo)
+node_modules/
+
+# Local environment and editor files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Note: assets/ and generated/ are committed on purpose; the README embeds them.

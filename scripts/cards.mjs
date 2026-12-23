@@ -258,7 +258,7 @@ export function languagesCard(d, t) {
     return `${svgOpen(W, H, `Most used languages for ${d.login}`, FADE, t)}
   <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="${t.card}" stroke="${t.cardEdge}"/>
   <g class="fade">${header}
-  <text x="32" y="140" class="sans af" font-size="17" fill="${t.blue}">Add the PROFILE_STATS_TOKEN secret so private repositories are included.</text></g>
+  <text x="32" y="140" class="sans af" font-size="17" fill="${t.blue}">Most of my work lives in private client repositories.</text></g>
 </svg>
 `;
   }
